@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-15",
+  "by": "Lynd - Lia-chan",
+  "channels": [
+    {
+      "name": "RCTI",
+      "url": "https://astatv.karaa.web.id/api/s/6.m3u8",
+      "group": "Favorit",
+      "logo": "https://i.imgur.com/iLFx8ia.png"
+    },
+    {
+      "name": "GTV",
+      "url": "https://astatv.karaa.web.id/api/s/10.m3u8",
+      "group": "Favorit",
+      "logo": "https://i.imgur.com/jjuKnYs.png"
+    },
+    {
+      "name": "RTV",
+      "url": "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8",
+      "group": "Favorit"
+    },
+    {
+      "name": "Trans TV",
+      "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+      "group": "Favorit",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png",
+      "referer": "https://www.cnnindonesia.com/",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    {
+      "name": "Trans7",
+      "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+      "group": "Favorit",
+      "logo": "https://i.imgur.com/fAbGImS.png",
+      "referer": "https://www.cnnindonesia.com/",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    {
+      "name": "tvOne",
+      "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8",
+      "group": "Favorit",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png",
+      "referer": "https://www.dens.tv/",
+      "userAgent": "DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1",
+      "origin": "https://www.dens.tv"
+    },
+    {
+      "name": "NET TV",
+      "url": "https://astatv.karaa.web.id/api/s/5486.m3u8",
+      "group": "Favorit"
+    },
+    {
+      "name": "SCTV",
+      "url": "https://astatv.karaa.web.id/api/s/871.m3u8",
+      "group": "Nasional",
+      "logo": "https://i.imgur.com/EMmOvnQ.png"
+    },
+    {
+      "name": "Indosiar",
+      "url": "https://astatv.karaa.web.id/api/s/1053.m3u8",
+      "group": "Nasional",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/960px-Indosiar_2015.svg.png"
+    },
+    {
+      "name": "MNC TV",
+      "url": "https://astatv.karaa.web.id/api/s/9.m3u8",
+      "group": "Nasional"
+    },
+    {
+      "name": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8",
+      "group": "Nasional",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    {
+      "name": "Metro TV",
+      "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
+      "group": "Berita",
+      "logo": "https://i.imgur.com/QnU70NI.png"
+    },
+    {
+      "name": "iNews",
+      "url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+      "group": "Berita"
+    },
+    {
+      "name": "BTV",
+      "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
+      "group": "Berita",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png"
+    }
+  ]
+}
